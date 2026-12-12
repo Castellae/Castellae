@@ -5,7 +5,7 @@
   <img src="https://media.discordapp.net/attachments/1410060450267271239/1575042584848629801/ht-wu-mtv6og1quhptbzywrwhgrlrqzhc4l21owc93qvj3texsujvtqmfrcdzftwgyynjlohuzwkhbpt0.jpg?ex=6b07d837&is=6b0686b7&hm=1fe7a97a31c62737c4f4750462d8ce81cae87bf2a46071bb8bed27bc006f61ca&format=webp" width="50%" />
 
   <h1> ༄ Ouro / Hanzo / Eden˙༄.°</h1>
-  <p><i>They/Any 𓇼 17 ~ 12/12 </i></p>
+  <p><i>They/Any 𓇼 18 ~ 12/12 </i></p>
   <a href="https://github.com/bryceslop">My chud brother</a>
 
 
