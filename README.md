@@ -2,7 +2,8 @@
 <div align="center">
 
   <!-- Banner Image (Replace URL with your own image or GIF link) -->
-  <img src="https://f2.toyhou.se/file/f2-toyhou-se/images/132885450_aW5dupBFQUsQp3b.jpg" width="50%" />
+  <img src="https://github.com/user-attachments/assets/f534e720-e9d5-4fcf-b98e-510f7a6e1174"
+width="50%" />
 
   <h1> ༄ Ouro / Hanzo / Eden˙༄.°</h1>
   <p><i>They/Any 𓇼 18 ~ 12/12 </i></p>
