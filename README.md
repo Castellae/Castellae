@@ -5,7 +5,7 @@
   <img src="https://github.com/user-attachments/assets/f534e720-e9d5-4fcf-b98e-510f7a6e1174"
 width="50%" />
 
-  <h1> ༄ Ouro / Hanzo / Eden˙༄.°</h1>
+  <h1> ༄ Ouro / Eden˙༄.°</h1>
   <p><i>They/Any 𓇼 18 ~ 12/12 </i></p>
   <a href="https://github.com/bryceslop">My chud brother</a>
 
